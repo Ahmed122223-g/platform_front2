@@ -1,5 +1,5 @@
 // يجب تغيير رابط الباك اند
-const API_BASE_URL = 'https://platform-back2.vercel.app/';
+const API_BASE_URL = 'https://platform-back2.vercel.app';
 
 export async function apiCall(endpoint, method = 'GET', data = null) {
     const token = localStorage.getItem('access_token');
